@@ -23,6 +23,18 @@
     {
       "url": "https://tvbox.libinghui.com/libs/self.json",
       "name": "自用"
+    },
+    {
+      "url": "https://raw.liucn.cc/box/m.json",
+      "name": "老刘备"
+    },
+    {
+      "url": "https://szyyds.cn/tv/x.json",
+      "name": "小马"
+    },
+    {
+      "url": "http://xhztv.top/4k.json",
+      "name": "小盒子"
     }
   ]
 
